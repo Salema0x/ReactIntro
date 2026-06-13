@@ -2,6 +2,8 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+> 📚 **Also in this repo:** a complete, beginner-to-job-ready **[DevOps Crash Course](./devops-crash-course/README.md)** — Linux, Networking, Git, CI/CD, Docker, Kubernetes, AWS, Terraform, Monitoring, Security, 5 portfolio projects, 500+ interview questions, and 30/60/90-day learning plans.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
